@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600&family=Press+Start+2P&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Press Start 2P", sans-serif;
+}
+
+body{
+    background-color: #FDD9F1;
+    color: #88075D;
+
+}
+
+.container{
+    text-align: center;
+    width: 100%;
+    padding: 10px 0;
+}
+
+.timer{
+    display: inline-block;
+    padding: 10px;
+    width: 600px;
+    box-sizing: border-box;
+}
+
+main{
+    width: 25rem;
+    height: 25rem;
+    border-radius: 50%;
+    text-align: center;
+    margin: 0 auto 2rem;
+    background:#F1AFDC;
+   
+}
+
+h1{
+    font-size: 2rem;
+    margin: 20px auto;
+}
+
+.button-container{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.pomodoro{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    margin: 2.5rem 0;
+    text-align: center;
+    border-radius: 50%;
+    background: #F1AFDC;
+    box-shadow: 20px 20px 42px #3A0328 -20px 42px #13010D;
+}
+
+.pomodoro::before{
+    content: "";
+    position: absolute;
+    border: 10px solid #88075D;
+    border-radius: 50%;
+    width: 24rem;
+    height: 24rem;
+}
+
+.container .timer h1{
+    font-size: 4rem;
+}
+
+.time{
+    font-size: 4rem !important;
+    margin: 20px auto;
+}
+
+.button-container {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.button{
+    background-color: #F1AFDC;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    transition: all .2s ease-in;
+}
+
+.button.active, .button:hover{
+    background-color: #88075D;
+}
+
+.hidden{
+    display: block;
+
+}
+
+
+.timer-display{
+    font-size: 4rem;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.buttons{
+    margin-top: 20px;
+
+}
+
+#start, #stop{
+    background-color: #DE76BD;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin: 10px;
+    cursor: pointer;
+    transition: all 1s ease-in;
+}
+
+#stop:hover{
+    background-color: tomato;
+}
+
+#start:hover{
+    background-color: #365938;
+}
+
+#start:selection{
+    background-color: #365938;
+}
+
+#stop:selection{
+    background-color: tomato;
+}
+
+#timer-message{
+    color: white;
+    background-color: tomato;
+
+    padding: .5rem;
+    font-size: 1rem;
+    text-align: center;
+    border-radius: 1rem,;
+}
+
+/*Responsiveness*/
+
+@media screen and (min-width: 320px) and (max-width: 600px){
+    .container{
+        transform: scale(0.9);
+
+    }
+
+    .timer{
+        width: 500px;
+    }
+
+}
